@@ -13,6 +13,8 @@ NOT_FOUND_TXT = DATA_DIR / "tmdb_not_found.txt"     # IMDb ids TMDB doesn't know
 IMDB_BASICS_URL = "https://datasets.imdbws.com/title.basics.tsv.gz"
 IMDB_RATINGS_URL = "https://datasets.imdbws.com/title.ratings.tsv.gz"
 MIN_VOTES = 10_000
+ADD_FROM_YEAR = 2025
+ADD_TO_YEAR = 2030
 
 # ---- TMDB ----
 TMDB_URL = "https://api.themoviedb.org/3"
